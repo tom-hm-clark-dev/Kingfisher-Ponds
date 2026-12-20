@@ -5,7 +5,7 @@ export default function Navbar() {
   return (
     <nav className='fixed w-full z-999'>
       <div className='w-full flex justify-center bg-accent-gold-500'>
-        <div className='w-full max-w-6xl flex justify-between text-heading-500'>
+        <div className='w-full sm:max-w-6xl xl:max-w-screen-2xl flex justify-between text-heading-500'>
           <div className='flex gap-4'>
             <p className=''>Facebook</p>
             <p className=''>Instagram</p>
@@ -14,7 +14,7 @@ export default function Navbar() {
         </div>
       </div>
       <div className='flex justify-center bg-heading-500/80 py-2 backdrop-blur-sm'>
-        <div className='w-full max-w-6xl flex justify-between'>
+        <div className='w-full sm:max-w-6xl xl:max-w-screen-2xl flex justify-between'>
           <div className='flex flex-col gap-2 text-bg-500'>
             <h2 className='font-serif uppercase text-3xl'>Kingfisher Ponds</h2>
             <p className='uppercase tracking-widest text-sm'>Pollington, East Yorkshire</p>
